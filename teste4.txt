@@ -1,3 +1,7 @@
 "Hello World !!" 
 Teste de pull
+<<<<<<< HEAD
 OI
+=======
+Teste de conflito
+>>>>>>> a10f9a265460e96fb63b66672dc419835f69328e
